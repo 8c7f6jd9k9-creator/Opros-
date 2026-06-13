@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240">
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f4cc8c"/>
+      <stop offset="1" stop-color="#b96f45"/>
+    </linearGradient>
+    <linearGradient id="rose" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff91b4"/>
+      <stop offset="1" stop-color="#b43172"/>
+    </linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="75" fill="none" stroke="url(#gold)" stroke-width="4"/>
+  <circle cx="120" cy="120" r="58" fill="none" stroke="#e5ad69" stroke-opacity=".38" stroke-width="2"/>
+  <path d="M120 18l10 56-10 14-10-14zM222 120l-56 10-14-10 14-10zM120 222l-10-56 10-14 10 14zM18 120l56-10 14 10-14 10z" fill="url(#gold)"/>
+  <path d="M120 87c-15-21-46-11-46 14 0 26 46 55 46 55s46-29 46-55c0-25-31-35-46-14z" fill="url(#rose)"/>
+  <circle cx="120" cy="120" r="99" fill="none" stroke="#e5ad69" stroke-opacity=".45" stroke-width="2" stroke-dasharray="3 10"/>
+</svg>
